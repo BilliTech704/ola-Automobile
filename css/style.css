@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: black;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+  color: gold;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(to right, black, #222);
+}
+
+.hero h1 {
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.services {
+  padding: 40px;
+  text-align: center;
+}
+
+.service-box {
+  display: inline-block;
+  background: #1c1c1c;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.page {
+  padding: 40px;
+}
+
+.page h1 {
+  margin-top: 0;
+}
+
+.service-detail {
+  background: #1c1c1c;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.contact-form button {
+  background: gold;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.form-status {
+  margin: 10px 0 0;
+  color: gold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .service-box {
+    display: block;
+  }
+}
